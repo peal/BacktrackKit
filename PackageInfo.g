@@ -92,6 +92,7 @@ Dependencies := rec(
                            ["primgrp", ">=3.4.0" ], # For the tests
                          ],
   SuggestedOtherPackages := [ ],
+  TestPackages := [["quickcheck", ">=1.0.0"]],
   ExternalConditions := [ ],
 ),
 
